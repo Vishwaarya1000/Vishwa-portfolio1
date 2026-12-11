@@ -1345,3 +1345,5 @@ body.on-dark:not(.menu-open) .header .burger span{ background: #f1ede4; }
 .store-shot{ display: block; width: 100%; aspect-ratio: 800 / 456; object-fit: cover; object-position: top; }
 .store-url{ white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; text-transform: none; }
 .store-bar{ min-width: 0; }
+.store-site{ width: 84%; }
+.v-raaj{ background: radial-gradient(circle at 75% 20%, rgba(212,255,58,.22), transparent 55%), radial-gradient(circle at 10% 90%, rgba(60,120,70,.35), transparent 55%), linear-gradient(135deg, #141815, #0c0e0c); }
