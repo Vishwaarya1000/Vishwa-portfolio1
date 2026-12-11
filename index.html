@@ -3,8 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Personal Portfolio Website</title>
+    <title>Vishwa Arya — Full-Stack & Python Developer</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="animations.css">
+    <script>document.documentElement.classList.add('js');</script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"/>
     <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.11/typed.min.js"></script>
@@ -18,7 +20,13 @@
 
 
 </head>
-<body>
+<body class="is-loading">
+    <div class="preloader" aria-hidden="true">
+        <div class="pl-bar"></div>
+        <div class="pl-name"><span style="animation-delay:.05s">V</span><span style="animation-delay:.09s">i</span><span style="animation-delay:.13s">s</span><span style="animation-delay:.17s">h</span><span style="animation-delay:.21s">w</span><span style="animation-delay:.25s">a</span><span class="accent" style="animation-delay:.29s">.</span></div>
+        <div class="pl-row"><span>Full-Stack &amp; Python Developer</span><span class="pl-count">000</span></div>
+    </div>
+    <div class="scroll-progress"></div>
     <div class="scroll-up-btn">
         <i class="fas fa-angle-up"></i>
     </div>
@@ -40,6 +48,7 @@
 
     <!-- home section start -->
     <section class="home" id="home">
+        <div class="hero-bg" aria-hidden="true"></div>
         <div class="max-width">
             <div class="home-content">
                 <div class="text-1">Hello, my name is</div>
@@ -47,7 +56,15 @@
                 <div class="text-3">And I'm a <span class="typing"></span></div>
             </div>
         </div>
+        <div class="scroll-hint"><span>Scroll</span><span class="line"></span></div>
     </section>
+
+    <div class="marquee" aria-hidden="true">
+        <div class="track">
+            <div class="item"><span>Full-Stack Developer</span><span class="dot"></span><span class="outline">Python Developer</span><span class="dot"></span><span>React &amp; Node.js</span><span class="dot"></span><span class="outline">Flask &amp; MongoDB</span><span class="dot"></span><span>Data Analysis</span><span class="dot"></span></div>
+            <div class="item"><span>Full-Stack Developer</span><span class="dot"></span><span class="outline">Python Developer</span><span class="dot"></span><span>React &amp; Node.js</span><span class="dot"></span><span class="outline">Flask &amp; MongoDB</span><span class="dot"></span><span>Data Analysis</span><span class="dot"></span></div>
+        </div>
+    </div>
 
     <!-- about section start -->
     <section class="about" id="about">
@@ -209,6 +226,8 @@
     </section>
 
     <!-- footer section start -->
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
     <script src="script.js"></script>
+    <script src="animations.js"></script>
     </body>
     </html>

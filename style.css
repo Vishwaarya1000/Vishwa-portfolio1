@@ -20,7 +20,7 @@
     text-decoration: none;
 }
 html{
-    scroll-behavior: smooth;
+    scroll-behavior: auto;
 }
 body{
     background: linear-gradient(135deg, #fff8ef 0%, #ffe7d7 34%, #ffe3ec 68%, #eef6ff 100%);
@@ -181,12 +181,10 @@ section .title::after{
 .home{
     position: relative;
     display: flex;
-    background: url("images/vishwaa.jpeg") no-repeat center;
+    background: #1f2a44;
     height: 100vh;
     color: #fff;
     min-height: 500px;
-    background-size: cover;
-    background-attachment: fixed;
     font-family: 'Ubuntu', sans-serif;
 }
 .home::before{
@@ -197,7 +195,7 @@ section .title::after{
 }
 .home .max-width{
     position: relative;
-    z-index: 1;
+    z-index: 2;
   width: 100%;
   display: flex;
 }
