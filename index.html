@@ -2,232 +2,474 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vishwa Arya — Full-Stack & Python Developer</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="animations.css">
-    <script>document.documentElement.classList.add('js');</script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"/>
-    <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.11/typed.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/waypoints/4.0.1/jquery.waypoints.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css"/>
-    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
-<meta name="description" content="Vishwa Arya - Web Developer Portfolio showcasing skills, services, and projects.">
-<meta name="keywords" content="Vishwa Arya, web developer, portfolio, Python, JavaScript, React, Node.js, Flask, Django">
-<meta name="author" content="Vishwa Arya">
-
-
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Vishwa Arya — Full-Stack &amp; Python Developer</title>
+    <meta name="description" content="Vishwa Arya — software engineer building full-stack products with React, Node.js and Python, and evaluating LLMs. Full-stack developer at Inkwell Innovations.">
+    <meta name="keywords" content="Vishwa Arya, software engineer, full-stack developer, React, Node.js, Python, LLM evaluation, portfolio">
+    <meta name="author" content="Vishwa Arya">
+    <meta name="theme-color" content="#0b0b0c">
+    <meta property="og:title" content="Vishwa Arya — Full-Stack &amp; Python Developer">
+    <meta property="og:description" content="Full-stack products with React, Node.js and Python, plus LLM evaluation and AI.">
+    <meta property="og:image" content="images/vishwa-night.jpg">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='16' fill='%230b0b0c'/><text x='50%' y='58%' text-anchor='middle' dominant-baseline='middle' font-family='Arial Black,Arial' font-weight='900' font-size='30' fill='%23d4ff3a'>VA</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;600;700;800&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=15">
 </head>
 <body class="is-loading">
-    <div class="preloader" aria-hidden="true">
-        <div class="pl-bar"></div>
-        <div class="pl-name"><span style="animation-delay:.05s">V</span><span style="animation-delay:.09s">i</span><span style="animation-delay:.13s">s</span><span style="animation-delay:.17s">h</span><span style="animation-delay:.21s">w</span><span style="animation-delay:.25s">a</span><span class="accent" style="animation-delay:.29s">.</span></div>
-        <div class="pl-row"><span>Full-Stack &amp; Python Developer</span><span class="pl-count">000</span></div>
-    </div>
-    <div class="scroll-progress"></div>
-    <div class="scroll-up-btn">
-        <i class="fas fa-angle-up"></i>
-    </div>
-    <nav class="navbar">
-        <div class="max-width">
-            <div class="logo"><a href="#">Portfo<span>lio.</span></a></div>
-            <ul class="menu">
-                <li><a href="#home" class="menu-btn">Home</a></li>
-                <li><a href="#about" class="menu-btn">About</a></li>
-                <li><a href="#services" class="menu-btn">Services</a></li>
-                <li><a href="#skills" class="menu-btn">Skills</a></li>
-                <li><a href="#contact" class="menu-btn">Contact</a></li>
-            </ul>
-            <div class="menu-btn">
-                <i class="fas fa-bars"></i>
+
+    <!-- Intro -->
+    <div class="intro" aria-hidden="true">
+        <canvas class="intro-canvas"></canvas>
+        <div class="intro-glow"></div>
+        <div class="intro-stage">
+            <div class="intro-bang"><span class="bang-bar"></span><span class="bang-dot"></span></div>
+            <div class="intro-name"><span style="--i:0">V</span><span style="--i:1">I</span><span style="--i:2">S</span><span style="--i:3">H</span><span style="--i:4">W</span><span style="--i:5">A</span><span class="in-dot" style="--i:6"></span></div>
+            <div class="intro-word">
+                <span class="iw-ghost" style="--g:1" aria-hidden="true">PORTFOLIO</span><span class="iw-ghost" style="--g:2" aria-hidden="true">PORTFOLIO</span><span class="iw-ghost" style="--g:3" aria-hidden="true">PORTFOLIO</span><span class="iw-ghost" style="--g:4" aria-hidden="true">PORTFOLIO</span>
+                <span class="iw-main"><span style="--i:0">P</span><span style="--i:1">O</span><span style="--i:2">R</span><span style="--i:3">T</span><span style="--i:4">F</span><span style="--i:5">O</span><span style="--i:6">L</span><span style="--i:7">I</span><span style="--i:8">O</span></span>
+                <span class="intro-sub"><b>Full-Stack</b> <em>&amp; AI Engineer</em></span>
             </div>
         </div>
-    </nav>
-
-    <!-- home section start -->
-    <section class="home" id="home">
-        <div class="hero-bg" aria-hidden="true"></div>
-        <div class="max-width">
-            <div class="home-content">
-                <div class="text-1">Hello, my name is</div>
-                <div class="text-2">Vishwa Arya</div>
-                <div class="text-3">And I'm a <span class="typing"></span></div>
-            </div>
-        </div>
-        <div class="scroll-hint"><span>Scroll</span><span class="line"></span></div>
-    </section>
-
-    <div class="marquee" aria-hidden="true">
-        <div class="track">
-            <div class="item"><span>Full-Stack Developer</span><span class="dot"></span><span class="outline">Python Developer</span><span class="dot"></span><span>React &amp; Node.js</span><span class="dot"></span><span class="outline">Flask &amp; MongoDB</span><span class="dot"></span><span>Data Analysis</span><span class="dot"></span></div>
-            <div class="item"><span>Full-Stack Developer</span><span class="dot"></span><span class="outline">Python Developer</span><span class="dot"></span><span>React &amp; Node.js</span><span class="dot"></span><span class="outline">Flask &amp; MongoDB</span><span class="dot"></span><span>Data Analysis</span><span class="dot"></span></div>
-        </div>
+        <div class="intro-foot"><span class="mono">Vishwa Arya — Portfolio ©2026</span><span class="intro-count mono">000</span></div>
+        <button class="intro-skip mono" type="button">Skip intro →</button>
     </div>
 
-    <!-- about section start -->
-    <section class="about" id="about">
-        <div class="max-width">
-            <h2 class="title">About me</h2>
-            <div class="about-content">
-                <div class="column left">
-                    <div class="image-frame">
-                        <img src="images/vsingle.jpeg" alt="Vishwa Arya" loading="lazy">
-                    </div>
+    <div class="scroll-progress" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
 
-                </div>
-                <div class="column right">
-                    <div class="text">I'm Vishwa and I'm a <span class="typing-2"></span></div>
-                    <p>Motivated Full-Stack and Python Developer with hands-on experience in web development, backend engineering, and data analysis. I work with Python, JavaScript, React.js, Node.js, Flask, MongoDB, and SQL to build clean, scalable, and user-focused products. I enjoy solving real problems, collaborating across teams, and shipping impactful solutions under tight timelines.</p>
-                    <a href="./images/Vishwa_Arya_ATS_Resume.pdf" download class="btn btn-primary">View CV</a>
+    <!-- Header -->
+    <header class="header">
+        <a href="#top" class="brand" aria-label="Vishwa Arya, back to top">
+            <span class="brand-mark">VA</span>
+            <span class="brand-name">Vishwa Arya</span>
+        </a>
+        <nav class="nav" aria-label="Primary">
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#work">Work</a>
+            <a href="#experience">Experience</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <div class="header-right">
+            <span class="clock mono" aria-label="Local time in India"><span class="clock-dot"></span>IN <span data-clock>--:--</span></span>
+            <a href="#contact" class="btn btn-sm btn-accent hide-sm">Let's talk</a>
+            <button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+                <span></span><span></span>
+            </button>
+        </div>
+    </header>
 
-                </div>
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+        <nav class="mm-links" aria-label="Mobile">
+            <a href="#about"><span class="mono">01</span>About</a>
+            <a href="#services"><span class="mono">02</span>Services</a>
+            <a href="#work"><span class="mono">03</span>Work</a>
+            <a href="#experience"><span class="mono">04</span>Experience</a>
+            <a href="#contact"><span class="mono">05</span>Contact</a>
+        </nav>
+        <div class="mm-foot">
+            <a href="mailto:vishwaarya3015@gmail.com">vishwaarya3015@gmail.com</a>
+            <div class="mm-socials">
+                <a href="https://www.linkedin.com/in/vishwa-arya-663186309/" target="_blank" rel="noopener">LinkedIn</a>
+                <a href="https://github.com/Vishwaarya1000" target="_blank" rel="noopener">GitHub</a>
             </div>
         </div>
-    </section>
+    </div>
 
-    <!-- services section start -->
-    <section class="services" id="services">
-        <div class="max-width">
-            <h2 class="title">My services</h2>
-            <div class="serv-content">
-                <div class="card">
-                    <div class="box">
-                        <i class="fas fa-paint-brush"></i>
-                        <div class="text">Frontend Development</div>
-                        <p>I build responsive and engaging user interfaces using HTML5, CSS3, JavaScript, React.js, Tailwind CSS, and EJS. My focus is on performance, accessibility, and clean UI structure that works smoothly across devices.</p>
-                    </div>
-                </div>
-                <div class="card">
-                    <div class="box">
-                        <i class="fas fa-chart-line"></i>
-                        <div class="text">Backend & APIs</div>
-                        <p>I develop secure and scalable backend systems with Flask, Node.js, Express.js, and REST APIs. I work with MongoDB, PostgreSQL, and SQL to design efficient data layers and deliver reliable server-side functionality.</p>
-                    </div>
-                </div>
-                <div class="card">
-                    <div class="box">
-                        <i class="fas fa-code"></i>
-                        <div class="text">Data Analysis</div>
-                        <p>I analyze structured data using Pandas and NumPy to extract practical insights and support better decisions. My experience includes turning raw datasets into clear, actionable outputs for real project needs.</p>
-                    </div>
-                </div>
-               </div>
-            </div>
-        </div>
-    </section>
+    <main id="top">
 
-    <!-- skills section start -->
-    <section class="skills" id="skills">
-        <div class="max-width">
-            <h2 class="title">My skills</h2>
-            <div class="skills-content">
-                <div class="column left">
-                    <div class="text">Technical skills aligned with industry work.</div>
-                    <p>Core strengths include Python and JavaScript development, frontend engineering with React.js and modern CSS frameworks, backend API development with Flask and Node.js/Express.js, database work with MongoDB and SQL, and data analysis with NumPy and Pandas. I also use Git and GitHub for collaborative, version-controlled workflows.</p>
+        <!-- Hero -->
+        <section class="hero hero-light" id="home">
+            <canvas class="hero-dust" aria-hidden="true"></canvas>
+            <div class="stage">
+                <h1 class="hero-title stage-title" aria-label="Explore my portfolio — Vishwa Arya, full-stack developer">
+                    <span class="line"><span class="split-chars">Explore my</span></span>
+                    <span class="line st-2"><span class="split-chars">Portfolio</span></span>
+                </h1>
+                <figure class="stage-person">
+                    <img src="images/vishwa-cutout.png?v=2" alt="Black-and-white portrait of Vishwa Arya" width="900" height="883" fetchpriority="high">
+                </figure>
+
+                <div class="stage-left">
+                    <p class="status reveal-up"><span class="pulse"></span>Open to work</p>
+                    <p class="stage-meta mono reveal-up">Vishwa Arya<br>Developer est. 2023</p>
+                    <a href="#about" class="stage-circle magnetic reveal-up" aria-label="Scroll to about"><span>↘</span></a>
                 </div>
-                <div class="column right">
-                    <div class="bars">
-                        <div class="info">
-                            <span>HTML/CSS</span>
-                            <span>90%</span>
-                        </div>
-                        <div class="line html"></div>
-                    </div>
-                    <div class="bars">
-                        <div class="info">
-                            <span>Python</span>
-                            <span>85%</span>
-                        </div>
-                        <div class="line python"></div>
-                    </div>
-                    <div class="bars">
-                        <div class="info">
-                            <span>JavaScript</span>
-                            <span>80%</span>
-                        </div>
-                        <div class="line javascript"></div>
-                    </div>
-                    <div class="bars">
-                        <div class="info">
-                            <span>React.js</span>
-                            <span>78%</span>
-                        </div>
-                        <div class="line react"></div>
-                    </div>
-                    <div class="bars">
-                        <div class="info">
-                            <span>Node.js & Flask</span>
-                            <span>80%</span>
-                        </div>
-                        <div class="line backend"></div>
-                    </div>
-                    <div class="bars">
-                        <div class="info">
-                            <span>MongoDB & SQL</span>
-                            <span>75%</span>
-                        </div>
-                        <div class="line database"></div>
-                    </div>
-                    <div class="bars">
-                        <div class="info">
-                            <span>NumPy & Pandas</span>
-                            <span>72%</span>
-                        </div>
-                        <div class="line data-analysis"></div>
+
+                <div class="stage-right">
+                    <p class="stage-copy reveal-up">I build <span class="hl">full-stack products</span> with React, Node.js and Python, and design <span class="hl">LLM evaluation</span> benchmarks.</p>
+                    <ul class="stage-tags mono reveal-up"><li>Web apps</li><li>APIs</li><li>LLM evals</li></ul>
+                    <div class="hero-cta reveal-up">
+                        <a href="#work" class="btn btn-accent magnetic">See my work <span class="arrow">→</span></a>
+                        <a href="images/Vishwa_Arya_Resume.pdf" class="btn btn-ghost magnetic" target="_blank" rel="noopener">CV <span class="arrow">↓</span></a>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
 
-    <!-- contact section start -->
-    <section class="contact" id="contact">
-            <div class="contact-wrapper">
-                <!-- contact section content -->
-            
+            <div class="container hero-stats">
+                <div class="stat reveal-up"><span class="stat-num" data-count="10" data-suffix="×">0</span><span class="stat-label">Monthly order growth for a client store</span></div>
+                <div class="stat reveal-up"><span class="stat-num" data-count="70" data-suffix="+">0</span><span class="stat-label">REST endpoints in my latest build</span></div>
+                <div class="stat reveal-up"><span class="stat-num" data-count="5">0</span><span class="stat-label">Client websites delivered since Aug 2026</span></div>
+                <a href="#about" class="scroll-cue" aria-label="Scroll to about"><span class="mono">Scroll</span><span class="cue-line"></span></a>
+            </div>
+        </section>
+
+        <!-- Tech marquee -->
+        <div class="marquee" aria-hidden="true">
+            <div class="marquee-track">
+                <div class="marquee-group">
+                    <span>React</span><i>✦</i><span class="o">Node.js</span><i>✦</i><span>Python</span><i>✦</i><span class="o">Express</span><i>✦</i><span>LLM Evals</span><i>✦</i><span class="o">Docker</span><i>✦</i><span>MongoDB</span><i>✦</i><span class="o">PostgreSQL</span><i>✦</i><span>Flask</span><i>✦</i><span class="o">Shopify</span><i>✦</i>
+                </div>
+                <div class="marquee-group">
+                    <span>React</span><i>✦</i><span class="o">Node.js</span><i>✦</i><span>Python</span><i>✦</i><span class="o">Express</span><i>✦</i><span>LLM Evals</span><i>✦</i><span class="o">Docker</span><i>✦</i><span>MongoDB</span><i>✦</i><span class="o">PostgreSQL</span><i>✦</i><span>Flask</span><i>✦</i><span class="o">Shopify</span><i>✦</i>
+                </div>
+            </div>
         </div>
-        <div class="max-width">
-            <h2 class="title">Contact me</h2>
-            <div class="contact-content">
-                    <div class="icons">
-                        <div class="row">
-                           
-                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-linkedin" viewBox="0 0 20 20">
-                                <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"/>
-                              </svg>
-                            <div class="info">
-                               <a  class= "btn" href="https://www.linkedin.com/in/vishwa-arya-663186309/">LinkedIn</a>
+
+        <!-- About -->
+        <section class="section about theme-dark" id="about">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow mono">(01) About</span>
+                </div>
+                <p class="about-statement" data-words>
+                    I'm Vishwa, an MCA (AI &amp; ML) student and full-stack developer. I build client e-commerce platforms with React, Node.js and SQL/NoSQL databases, and I've designed automated LLM benchmarks. I care about clean code, fast products and shipping features end to end.
+                </p>
+
+                <div class="about-grid">
+                    <div class="about-photo reveal-clip">
+                        <img src="images/vishwa-suit.jpg" alt="Vishwa Arya in a black double-breasted suit adjusting his watch" width="1050" height="1400" loading="lazy">
+                    </div>
+                    <div class="about-facts">
+                        <div class="fact reveal-up"><span class="mono">Now</span><p>Full-Stack Developer at Inkwell Innovations LLP, building and growing client stores</p></div>
+                        <div class="fact reveal-up"><span class="mono">Studying</span><p>MCA in Artificial Intelligence &amp; Machine Learning at Chandigarh University</p></div>
+                        <div class="fact reveal-up"><span class="mono">Previously</span><p>Benchmark &amp; QA Engineer at Turing, designing LLM evaluation tasks</p></div>
+                        <div class="fact reveal-up"><span class="mono">Background</span><p>B.Sc. Graphic &amp; Web Designing, so I design and build</p></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services -->
+        <section class="section services" id="services">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow mono">(02) Services</span>
+                    <h2 class="section-title"><span class="line"><span>What I</span></span> <span class="line"><span><em>do best</em></span></span></h2>
+                </div>
+
+                <div class="service-list">
+                    <article class="service reveal-up">
+                        <span class="service-num mono">01</span>
+                        <h3>Full-stack web apps</h3>
+                        <p>React storefronts and admin dashboards on Node.js/Express backends, with auth, payments and automated tests.</p>
+                        <ul class="tags"><li>React</li><li>Node / Express</li><li>JWT</li><li>SQLite / SQL</li></ul>
+                        <span class="service-arrow" aria-hidden="true">↗</span>
+                    </article>
+                    <article class="service reveal-up">
+                        <span class="service-num mono">02</span>
+                        <h3>Backend &amp; APIs</h3>
+                        <p>Secure RESTful APIs in Node.js and Flask using MVC, with access control enforced right down to the database query.</p>
+                        <ul class="tags"><li>Flask</li><li>Express</li><li>MongoDB</li><li>PostgreSQL</li></ul>
+                        <span class="service-arrow" aria-hidden="true">↗</span>
+                    </article>
+                    <article class="service reveal-up">
+                        <span class="service-num mono">03</span>
+                        <h3>E-commerce growth</h3>
+                        <p>Shopify stores tuned for speed, product pages, checkout and SEO, plus Flow automations for follow-ups and repeat buyers.</p>
+                        <ul class="tags"><li>Shopify</li><li>Shopify Flow</li><li>SEO</li><li>Migrations</li></ul>
+                        <span class="service-arrow" aria-hidden="true">↗</span>
+                    </article>
+                    <article class="service reveal-up">
+                        <span class="service-num mono">04</span>
+                        <h3>LLM evaluation &amp; AI</h3>
+                        <p>Benchmark tasks, task prompts and Python verifiers for LLMs, run on Docker-based grading harnesses.</p>
+                        <ul class="tags"><li>Python</li><li>Docker</li><li>Prompt design</li><li>Test automation</li></ul>
+                        <span class="service-arrow" aria-hidden="true">↗</span>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Work -->
+        <section class="section work theme-dark" id="work">
+            <div class="container">
+                <div class="section-head split">
+                    <div>
+                        <span class="eyebrow mono">(03) Selected work</span>
+                        <h2 class="section-title"><span class="line"><span>Things I've</span></span> <span class="line"><span><em>built</em></span></span></h2>
+                    </div>
+                    <a href="https://github.com/Vishwaarya1000" class="link-arrow" target="_blank" rel="noopener">GitHub profile <span>↗</span></a>
+                </div>
+
+                <div class="projects">
+                    <article class="project project-lg project-wide reveal-up">
+                        <div class="project-visual v-store" aria-hidden="true">
+                            <div class="store">
+                                <div class="store-bar"><i></i><i></i><i></i><span class="store-url mono">fcukingvape-demo.vercel.app</span></div>
+                                <img class="store-shot" src="images/sites/fcukingvape.jpg" alt="" width="800" height="456" loading="lazy">
+                            </div>
+                            <div class="store-chips">
+                                <span class="mono">70+ endpoints</span>
+                                <span class="mono">66 API tests</span>
+                                <span class="mono">50 states + DC</span>
                             </div>
                         </div>
-                        <div class="row">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-github" viewBox="0 0 16 16">
-                                <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.54 7.54 0 0 1 2-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/>
-                            </svg>
-                            <div class="info">
-                                <a class="btn" href="https://github.com/vishwaarya3015">GitHub</a>
+                        <div class="project-info">
+                            <div class="project-meta mono"><span>01</span><span>Client project · Oct 2026 — now</span></div>
+                            <h3>Fcukingvape — self-hosted e-commerce store</h3>
+                            <p>Replaced a US retailer's Shopify store with a custom React (Vite) storefront and admin dashboard on a Node.js/Express backend, migrating 121 product variants across 8 product lines.</p>
+                            <ul class="points">
+                                <li>70+ REST API endpoints, SQLite database, JWT and Google sign-in, and 301 redirects from the old Shopify URLs</li>
+                                <li>Server-enforced compliance for all 50 US states plus DC: 21+ age gate, ID verification before shipping, shipping and flavour bans</li>
+                                <li>Authorize.net payments with signed webhooks</li>
+                                <li>66 automated API tests, every photo auto-resized into 3 WebP sizes, nightly backups with 14-day retention</li>
+                            </ul>
+                            <ul class="tags"><li>React</li><li>Node.js</li><li>Express</li><li>SQLite</li><li>JWT</li><li>Claude Code</li></ul>
+                            <div class="project-links">
+                                <a class="btn btn-accent magnetic" href="https://fcukingvape-demo.vercel.app" target="_blank" rel="noopener">Live site <span class="arrow">↗</span></a>
+                                <a class="link-arrow" href="https://github.com/Vishwaarya1000/fcukingvape-store" target="_blank" rel="noopener">View on GitHub <span>↗</span></a>
                             </div>
                         </div>
-                        <div class="row">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-envelope-fill" viewBox="0 0 20 20">
-                                <path d="M.05 3.555A2 2 0 0 1 2 2h12a2 2 0 0 1 1.95 1.555L8 8.414zM0 4.697v7.104l5.803-3.558zM6.761 8.83l-6.57 4.027A2 2 0 0 0 2 14h12a2 2 0 0 0 1.808-1.144l-6.57-4.027L8 9.586zm3.436-.586L16 11.801V4.697z"/>
-                              </svg>
-                            <div class="info">
-                                <a class="btn" href="mailto:vishwaarya3015@gmail.com">Mail</a>
-                               
+                    </article>
+
+                    <a class="project reveal-up" href="https://github.com/Vishwaarya1000/notes-api" target="_blank" rel="noopener" style="--cta: 'View on GitHub ↗'">
+                        <div class="project-visual v-api" aria-hidden="true">
+                            <pre class="code"><span class="k">POST</span> /api/auth/login
+<span class="k">GET</span>  /api/notes
+<span class="c">// 200 OK · JWT ✓ · bcrypt ✓</span></pre>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-meta mono"><span>02</span><span>Backend · Apr 2026</span></div>
+                            <h3>Secure Notes REST API</h3>
+                            <p>MVC REST API with JWT authentication, bcrypt password hashing and Express middleware. Each user can only reach their own notes, enforced at the MongoDB query level.</p>
+                            <ul class="tags"><li>Node.js</li><li>Express</li><li>MongoDB</li><li>JWT</li></ul>
+                        </div>
+                    </a>
+
+                    <a class="project reveal-up" href="https://raajorganics.com" target="_blank" rel="noopener" style="--cta: 'Visit raajorganics.com ↗'">
+                        <div class="project-visual v-growth" aria-hidden="true">
+                            <div class="growth">
+                                <div class="growth-num">10×</div>
+                                <div class="growth-bars"><span style="--h:8%"></span><span style="--h:14%"></span><span style="--h:30%"></span><span style="--h:52%"></span><span style="--h:78%"></span><span style="--h:100%"></span></div>
+                                <span class="mono">orders / month</span>
                             </div>
                         </div>
+                        <div class="project-info">
+                            <div class="project-meta mono"><span>03</span><span>Client work · Inkwell Innovations</span></div>
+                            <h3>Raaj Organics store growth</h3>
+                            <p>Took monthly orders from 1–2 to 20–30 by optimising the Shopify store's speed, product pages, checkout and SEO, and setting up Shopify Flow automations for follow-ups, repeat purchases and retargeting.</p>
+                            <ul class="tags"><li>Shopify</li><li>Shopify Flow</li><li>SEO</li><li>CRO</li></ul>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="showcase" style="--n:5">
+                    <div class="sc-sticky">
+                        <div class="sc-head">
+                            <span class="mono">Client websites delivered</span>
+                            <span class="mono">Since Aug 2026</span>
+                        </div>
+                        <div class="sc-info" aria-live="polite">
+                            <span class="sc-count mono"><b>01</b> / 05</span>
+                            <h3 class="sc-name">Fcukingvape</h3>
+                            <p class="sc-type">Custom e-commerce store · React + Node.js (live demo)</p>
+                            <a class="sc-visit link-arrow" href="https://fcukingvape-demo.vercel.app" target="_blank" rel="noopener"><span class="sc-domain">fcukingvape-demo.vercel.app</span> <span>↗</span></a>
+                        </div>
+                        <div class="sc-drum">
+                            <div class="sc-ring">
+                            <a class="sc-card" style="--i:0" href="https://fcukingvape-demo.vercel.app" target="_blank" rel="noopener" data-name="Fcukingvape" data-domain="fcukingvape-demo.vercel.app" data-type="Custom e-commerce store · React + Node.js (live demo)" aria-label="Open fcukingvape-demo.vercel.app">
+                                <span class="sc-bar"><i></i><i></i><i></i><b>fcukingvape-demo.vercel.app</b></span>
+                                <img src="images/sites/fcukingvape.jpg" alt="Homepage of the Fcukingvape store demo" width="800" height="456" loading="lazy">
+                            </a>
+                            <a class="sc-card" style="--i:1" href="https://raajorganics.com" target="_blank" rel="noopener" data-name="Raaj Organics" data-domain="raajorganics.com" data-type="Shopify store" aria-label="Open raajorganics.com">
+                                <span class="sc-bar"><i></i><i></i><i></i><b>raajorganics.com</b></span>
+                                <img src="images/sites/raajorganics.jpg" alt="Homepage of raajorganics.com" width="800" height="456" loading="lazy">
+                            </a>
+                            <a class="sc-card" style="--i:2" href="https://ayurvana.store" target="_blank" rel="noopener" data-name="Ayurvana" data-domain="ayurvana.store" data-type="Shopify store" aria-label="Open ayurvana.store">
+                                <span class="sc-bar"><i></i><i></i><i></i><b>ayurvana.store</b></span>
+                                <img src="images/sites/ayurvana.jpg" alt="Homepage of ayurvana.store" width="800" height="456" loading="lazy">
+                            </a>
+                            <a class="sc-card" style="--i:3" href="https://getrdoneplumbingfix.com" target="_blank" rel="noopener" data-name="Get 'R Done Plumbing" data-domain="getrdoneplumbingfix.com" data-type="Service website · US plumbing business" aria-label="Open getrdoneplumbingfix.com">
+                                <span class="sc-bar"><i></i><i></i><i></i><b>getrdoneplumbingfix.com</b></span>
+                                <img src="images/sites/getrdone.jpg" alt="Homepage of getrdoneplumbingfix.com" width="800" height="456" loading="lazy">
+                            </a>
+                            <a class="sc-card" style="--i:4" href="https://soulfulconfidencewithhypnosis.com" target="_blank" rel="noopener" data-name="Soulful Hypnosis" data-domain="soulfulconfidencewithhypnosis.com" data-type="Coaching website · hypnotherapy practice" aria-label="Open soulfulconfidencewithhypnosis.com">
+                                <span class="sc-bar"><i></i><i></i><i></i><b>soulfulconfidencewithhypnosis.com</b></span>
+                                <img src="images/sites/soulful.jpg" alt="Homepage of soulfulconfidencewithhypnosis.com" width="800" height="456" loading="lazy">
+                            </a>
+                            </div>
+                        </div>
+                        <ol class="sc-list">
+                        <li><button type="button" data-i="0"><span class="mono">01</span>Fcukingvape</button></li>
+                        <li><button type="button" data-i="1"><span class="mono">02</span>Raaj Organics</button></li>
+                        <li><button type="button" data-i="2"><span class="mono">03</span>Ayurvana</button></li>
+                        <li><button type="button" data-i="3"><span class="mono">04</span>Get 'R Done Plumbing</button></li>
+                        <li><button type="button" data-i="4"><span class="mono">05</span>Soulful Hypnosis</button></li>
+                        </ol>
+                        <p class="sc-hint mono">↓ Scroll or drag the drum to cycle</p>
                     </div>
                 </div>
             </div>
-        </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- footer section start -->
+        <!-- Experience & education -->
+        <section class="section experience" id="experience">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow mono">(04) Journey</span>
+                    <h2 class="section-title"><span class="line"><span>Experience &amp;</span></span> <span class="line"><span><em>education</em></span></span></h2>
+                </div>
+
+                <div class="fold-tl">
+                    <div class="fold-spine" aria-hidden="true"><span class="fold-spine-fill"></span></div>
+                    <article class="fold-item right">
+                        <span class="fold-node" aria-hidden="true"></span>
+                        <span class="fold-date mono">Aug 2026 — Present</span>
+                        <div class="fold-arm">
+                            <div class="fold-card">
+                                <div class="fold-card-top"><span class="tl-date mono">Aug 2026 — Present</span><span class="tl-tag accent">Current</span></div>
+                                <h3>Full-Stack Developer</h3>
+                            <p class="tl-org">Inkwell Innovations LLP, Mohali</p>
+                            <ul class="tl-points">
+                                <li>Grew Raaj Organics' monthly orders over 10× through store speed, product page, checkout and SEO work plus Shopify Flow automations.</li>
+                                <li>Built a custom full-stack e-commerce platform for a US retail client, replacing its Shopify store and migrating 121 product variants across 8 product lines.</li>
+                                <li>Delivered 5 client websites, including Shopify stores for raajorganics.com and ayurvana.store, a service site for a US plumbing business and a hypnotherapy coaching site.</li>
+                            </ul>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="fold-item left">
+                        <span class="fold-node" aria-hidden="true"></span>
+                        <span class="fold-date mono">Aug — Nov 2026</span>
+                        <div class="fold-arm">
+                            <div class="fold-card">
+                                <div class="fold-card-top"><span class="tl-date mono">Aug — Nov 2026</span><span class="tl-tag">Contract</span></div>
+                                <h3>Benchmark &amp; QA Engineer</h3>
+                            <p class="tl-org">Turing · Remote contract</p>
+                            <ul class="tl-points">
+                                <li>Designed automated evaluation tasks for LLMs, writing task prompts and Python reference solutions verified by automated graders.</li>
+                                <li>Fixed an answer-leakage defect in a task prompt and debugged Docker-based grading infrastructure that was producing false pass/fail results.</li>
+                                <li>Built a Python pipeline that migrated 20+ verifier checks between JSON schema versions with zero coverage loss.</li>
+                            </ul>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="fold-item right">
+                        <span class="fold-node" aria-hidden="true"></span>
+                        <span class="fold-date mono">May — Jul 2024</span>
+                        <div class="fold-arm">
+                            <div class="fold-card">
+                                <div class="fold-card-top"><span class="tl-date mono">May — Jul 2024</span><span class="tl-tag">Training</span></div>
+                                <h3>Python Trainee</h3>
+                            <p class="tl-org">Grazitti Interactive, Mohali</p>
+                            <ul class="tl-points">
+                                <li>Developed RESTful API backend services with Flask and MongoDB following MVC design.</li>
+                                <li>Built Python data-processing scripts (Pandas, NumPy) with validation that caught data-integrity issues before they reached backend services.</li>
+                            </ul>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="fold-item left">
+                        <span class="fold-node" aria-hidden="true"></span>
+                        <span class="fold-date mono">2025 — 2027</span>
+                        <div class="fold-arm">
+                            <div class="fold-card">
+                                <div class="fold-card-top"><span class="tl-date mono">2025 — 2027</span><span class="tl-tag">Education</span></div>
+                                <h3>MCA, AI &amp; Machine Learning</h3>
+                            <p class="tl-org">Chandigarh University, Mohali · In progress</p>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="fold-item right">
+                        <span class="fold-node" aria-hidden="true"></span>
+                        <span class="fold-date mono">2022 — 2025</span>
+                        <div class="fold-arm">
+                            <div class="fold-card">
+                                <div class="fold-card-top"><span class="tl-date mono">2022 — 2025</span><span class="tl-tag">Education</span></div>
+                                <h3>B.Sc. Graphic &amp; Web Designing</h3>
+                            <p class="tl-org">Chandigarh Group of Colleges, Landran · CGPA 7.8</p>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="skills-block">
+                    <h3 class="skills-title reveal-up">Toolkit</h3>
+                    <div class="skill-groups">
+                        <div class="skill-group reveal-up"><span class="mono">Languages</span><ul class="chips"><li>Python</li><li>JavaScript</li><li>SQL</li><li>Pandas</li><li>NumPy</li></ul></div>
+                        <div class="skill-group reveal-up"><span class="mono">Frontend</span><ul class="chips"><li>React</li><li>HTML5</li><li>CSS3</li><li>ES6+</li><li>Axios</li><li>Responsive design</li></ul></div>
+                        <div class="skill-group reveal-up"><span class="mono">Backend</span><ul class="chips"><li>Node.js</li><li>Express.js</li><li>Flask</li><li>REST APIs</li><li>MVC</li><li>JWT</li></ul></div>
+                        <div class="skill-group reveal-up"><span class="mono">Databases</span><ul class="chips"><li>MongoDB</li><li>PostgreSQL</li><li>SQLite</li><li>ER design</li></ul></div>
+                        <div class="skill-group reveal-up"><span class="mono">AI &amp; LLM</span><ul class="chips"><li>LLM evaluation</li><li>Benchmark design</li><li>Eval prompts</li><li>Claude Code</li><li>Test automation</li></ul></div>
+                        <div class="skill-group reveal-up"><span class="mono">Infra &amp; tools</span><ul class="chips"><li>Docker</li><li>CI/CD</li><li>Vercel</li><li>Git</li><li>GitHub</li><li>Postman</li></ul></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements -->
+        <section class="section achievements theme-dark" id="achievements">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow mono">(05) Highlights</span>
+                    <h2 class="section-title"><span class="line"><span>Wins &amp;</span></span> <span class="line"><span><em>results</em></span></span></h2>
+                </div>
+                <div class="awards">
+                    <article class="award reveal-up">
+                        <div class="award-num"><span data-count="500" data-suffix="+">0</span></div>
+                        <div>
+                            <h3>National Hackathon Semi-Finalist</h3>
+                            <p class="mono">SAP × PSG iTech · 2024</p>
+                            <p>Led a team of 5 to design and build an AI-powered prototype, placing among the top teams out of 500+ nationwide.</p>
+                        </div>
+                    </article>
+                    <article class="award reveal-up">
+                        <div class="award-num"><span data-count="10" data-suffix="×">0</span></div>
+                        <div>
+                            <h3>Order growth for Raaj Organics</h3>
+                            <p class="mono">Inkwell Innovations · 2026</p>
+                            <p>Took a client's monthly orders from 1–2 to 20–30 through store performance, checkout and SEO work plus Shopify Flow automations.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="contact" id="contact">
+            <div class="container">
+                <span class="eyebrow mono">(06) Contact</span>
+                <h2 class="contact-title">
+                    <span class="line"><span>Let's build</span></span>
+                    <span class="line"><span><em>something</em> great.</span></span>
+                </h2>
+                <div class="contact-row">
+                    <a href="mailto:vishwaarya3015@gmail.com" class="contact-email">vishwaarya3015@gmail.com</a>
+                    <button class="btn btn-ghost copy-btn magnetic" data-copy="vishwaarya3015@gmail.com"><span class="copy-label">Copy email</span></button>
+                </div>
+                <div class="socials">
+                    <a href="https://www.linkedin.com/in/vishwa-arya-663186309/" target="_blank" rel="noopener" class="social">LinkedIn <span>↗</span></a>
+                    <a href="https://github.com/Vishwaarya1000" target="_blank" rel="noopener" class="social">GitHub <span>↗</span></a>
+                    <a href="images/Vishwa_Arya_Resume.pdf" target="_blank" rel="noopener" class="social">Resume <span>↗</span></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <span>© <span data-year>2026</span> Vishwa Arya</span>
+            <span class="mono">Mohali, India · <span data-clock>--:--</span> IST</span>
+            <a href="#top" class="to-top">Back to top ↑</a>
+        </div>
+        <div class="footer-giant" aria-hidden="true">VISHWA ARYA</div>
+    </footer>
+
     <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
-    <script src="script.js"></script>
-    <script src="animations.js"></script>
-    </body>
-    </html>
+    <script src="script.js?v=6"></script>
+</body>
+</html>
